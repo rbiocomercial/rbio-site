@@ -176,7 +176,7 @@ window.RBIO_MEIOS = {
  c:['Peptona','Glicose','Fosfato de potássio monobásico','Sulfato de magnésio','Rosa bengala','Dicloran','Cloranfenicol','Ágar'], ph:'5,6 ± 0,2', e:'Autoclavar em ciclo validado. Proteger da luz: a rosa bengala se degrada e pode inibir o crescimento.',
  o:[['bol','pi','Colônias compactas, de contorno definido, com verso rosado.']],
  i:'Incubação a 25 °C por 5 a 7 dias, sem inverter as placas.'},
-{n:'Meio cromogênico ONPG-MUG para coliformes', s:['ONPG-MUG','substrato cromogênico definido','Colilert','Aquateste Coli','Readycult','Chromocult','coliformes em água'], t:['agua'], u:'Água · coliformes totais e E. coli',
+{n:'Meio cromogênico ONPG-MUG para coliformes', s:['ONPG-MUG','substrato cromogênico definido','Colilert','Readycult','Chromocult','coliformes em água'], t:['agua'], u:'Água · coliformes totais e E. coli',
  w:'Método do substrato enzimático definido, muito usado em água potável. A enzima beta-galactosidase dos coliformes totais quebra o ONPG e deixa a amostra amarela; a beta-glicuronidase da E. coli quebra o MUG e produz fluorescência azul sob luz ultravioleta. Dá o resultado em 24 horas, sem confirmação em outro meio.',
  c:['Sais nutritivos','ONPG (substrato dos coliformes totais)','MUG (substrato da E. coli)','Inibidores da flora acompanhante'], ph:'conforme o fabricante', e:'Pronto para uso. Dissolver o reagente na amostra e incubar. Comparar sempre com o padrão de cor do fabricante.',
  o:[['co','pi','Amostra amarela: coliformes totais presentes.'],['ec','pi','Fluorescência azul sob UV de 365 nm: E. coli presente.']],
