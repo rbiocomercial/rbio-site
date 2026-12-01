@@ -259,6 +259,8 @@ footer{background:#061d2d;color:#a9c2cc;padding:38px 0 22px;margin-top:20px}
 <h2>Diga o que você precisa em 30 segundos</h2>
 <p>Marque as linhas de interesse e envie. A mensagem vai pronta para o nosso WhatsApp comercial.</p>
 <p class="cnpj-note"><strong>Atendimento exclusivo para empresas (CNPJ).</strong> Não atendemos pessoa física.</p>
+
+<div data-rbio-mascote data-intervalo="8000"></div>
 </div>
 <form class="qform" id="qform" novalidate>
 <label class="f">O que você procura?</label>
@@ -303,7 +305,7 @@ window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(msg),'_blank','noope
 }
 E.forEach(function(e,i){var b=document.createElement('button');b.type='button';b.role='tab';b.textContent=e.k;b.onclick=function(){show(i)};b.onkeydown=function(ev){if(ev.key==='ArrowDown'||ev.key==='ArrowRight'){ev.preventDefault();var j=(i+1)%E.length;show(j);tabs.children[j].focus()}if(ev.key==='ArrowUp'||ev.key==='ArrowLeft'){ev.preventDefault();var j=(i-1+E.length)%E.length;show(j);tabs.children[j].focus()}};tabs.appendChild(b)});
 show(0);
-var C=['Cepas de referência','Meios de cultura','Placas prontas','Análise de água','Monitoramento ambiental','MALDI-TOF','Hemocultura','Outro'];
+var C=['Cepas de referência','Meios de cultura','Placas prontas','Análise de água','Monitoramento ambiental','MALDI-TOF','Descartáveis estéreis','Outro'];
 document.getElementById('chips').innerHTML=C.map(function(c){return '<label><input type="checkbox" value="'+c+'"><span>'+c+'</span></label>'}).join('');
 var f=document.getElementById('qform'),qe=document.getElementById('qerr');
 f.addEventListener('input',function(){qe.textContent=''});
@@ -321,5 +323,6 @@ if(typeof rbioLead==='function')rbioLead('cotacao_rapida');
 window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(msg),'_blank','noopener');});
 })();
 </script>
+<script src="mascotes-rbio.js" defer></script>
 </body>
 </html>
