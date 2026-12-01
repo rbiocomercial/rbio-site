@@ -171,7 +171,7 @@ var em=document.getElementById('qe').value.trim(),uf=document.getElementById('qu
 var err=document.getElementById('qerr');
 if(!it.length||!em||uf.length!==2||!cnpjOk(cn)){err.style.display='block';return;}err.style.display='none';
 var msg='Olá, RBio! Gostaria de uma cotação de descartáveis (caixa fechada):\n'+it.join('\n')+'\n\nEmpresa: '+em+'\nCNPJ: '+cn+'\nUF: '+uf+(qt?'\nFrequência: '+qt:'');
-if(window.gtag)try{gtag('event','generate_lead',{form:'cotacao_descartaveis'});}catch(x){}
+if(typeof rbioLead==='function')rbioLead('cotacao_descartaveis');
 window.open('https://wa.me/5562981307973?text='+encodeURIComponent(msg),'_blank','noopener');});
 document.querySelectorAll('[data-track]').forEach(function(a){a.addEventListener('click',function(){if(window.gtag)try{gtag('event','file_download',{file_name:'catalogo-descartaveis-rbio.pdf'});}catch(x){}});});
 })();
