@@ -1,0 +1,13 @@
+{
+ "data": "2026-12-18",
+ "linkedin": {
+  "connector": "linkedin_organic",
+  "account": "145447703",
+  "action": "create_document_post",
+  "params": {
+   "document_url": "https://rbios.com.br/img/posts/dez/2026-12-18-linkedin.pdf",
+   "title": "Filtração por membrana – RBio",
+   "commentary": "Filtração por membrana: 0,45 ou 0,22 µm?\n\n• 0,45 µm (contagem): membrana dos métodos de contagem em água, como coliformes e E. coli; retém as bactérias e as colônias crescem sobre ela (Standard Methods 9222).\n• 0,22 µm (esterilização): porosidade de grau esterilizante, validada com Brevundimonas diminuta (ASTM F838), para esterilizar soluções e suplementos que não vão ao autoclave.\n\nTrocar uma pela outra compromete o resultado.\n\nRBio Soluções Biológicas · rbios.com.br\n\n#analisedeagua #microbiologia #controledequalidade #filtracao #BPF"
+  }
+ }
+}
