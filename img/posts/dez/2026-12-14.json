@@ -1,0 +1,13 @@
+{
+ "data": "2026-12-14",
+ "linkedin": {
+  "connector": "linkedin_organic",
+  "account": "145447703",
+  "action": "create_document_post",
+  "params": {
+   "document_url": "https://rbios.com.br/img/posts/dez/2026-12-14-linkedin.pdf",
+   "title": "Promoção de crescimento – RBio",
+   "commentary": "Promoção de crescimento: como provar que o seu meio de cultura funciona\n\nTodo lote de meio, comprado pronto ou preparado internamente, precisa mostrar que recupera os micro-organismos antes de liberar resultados.\n\n• O teste: inóculo de cepas de referência com até 100 UFC.\n• Meio sólido: recuperação dentro do fator 2 do valor calculado para o inóculo.\n• Meio líquido: crescimento visível e comparável ao de um lote já aprovado.\n\nQuem prepara os próprios meios também precisa da tampa no lugar, do preparo à incubação. É para isso que existe a placa de Petri com trava.\n\nReferências: USP <61>; Ph. Eur. 2.6.12; Farmacopeia Brasileira, 6ª ed.\n\nNo seu laboratório, qual cepa dá mais trabalho na promoção de crescimento?\n\nRBio Soluções Biológicas · rbios.com.br\n\n#controledequalidade #microbiologia #industriafarmaceutica #farmacopeia #BPF"
+  }
+ }
+}
