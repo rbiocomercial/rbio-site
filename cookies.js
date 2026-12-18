@@ -24,13 +24,17 @@
     box = document.createElement('div');
     box.className = 'cookie-banner';
     box.setAttribute('role', 'region');
-    box.setAttribute('aria-label', 'Aviso de cookies');
+    var en = /^en/i.test(document.documentElement.lang || '');
+    box.setAttribute('aria-label', en ? 'Cookie notice' : 'Aviso de cookies');
     box.innerHTML =
-      '<p>Usamos cookies do Google (Analytics e Ads) para medir o uso do site e o desempenho dos anúncios. ' +
-      'Você escolhe se aceita. Saiba mais na <a href="politica-de-privacidade.html">Política de Privacidade</a>.</p>' +
+      (en
+        ? '<p>We use Google cookies (Analytics and Ads) to measure site usage and ad performance. ' +
+          'You choose whether to accept them. Learn more in our <a href="politica-de-privacidade.html">Privacy Policy</a> (in Portuguese).</p>'
+        : '<p>Usamos cookies do Google (Analytics e Ads) para medir o uso do site e o desempenho dos anúncios. ' +
+          'Você escolhe se aceita. Saiba mais na <a href="politica-de-privacidade.html">Política de Privacidade</a>.</p>') +
       '<div class="cookie-actions">' +
-      '<button type="button" data-c="denied">Recusar</button>' +
-      '<button type="button" data-c="granted">Aceitar</button>' +
+      '<button type="button" data-c="denied">' + (en ? 'Decline' : 'Recusar') + '</button>' +
+      '<button type="button" data-c="granted">' + (en ? 'Accept' : 'Aceitar') + '</button>' +
       '</div>';
     box.addEventListener('click', function (e) {
       var b = e.target.closest('button[data-c]');
