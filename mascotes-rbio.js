@@ -6,10 +6,10 @@
     {img:'img/mascotes/coco-bone.webp',nome:'Coco',fala:'Pedido programado = preço garantido por 60 dias. Joinha!'}
   ];
   var css='.rbio-mascote{display:flex;align-items:flex-end;gap:14px;margin-top:22px;min-height:190px}'+
-  '.rbio-mascote img{height:180px;width:auto;max-width:170px;object-fit:contain;transition:opacity .45s,transform .45s;filter:drop-shadow(0 8px 14px rgba(8,40,63,.15))}'+
-  '.rbio-mascote .bal{position:relative;background:#fff;border:1px solid #d9e7ea;border-radius:14px;padding:12px 14px;font-size:14px;color:#18333e;max-width:260px;margin-bottom:70px;box-shadow:0 6px 18px rgba(8,40,63,.07);transition:opacity .45s}'+
-  '.rbio-mascote .bal b{display:block;color:#087b88;font-size:12px;letter-spacing:.4px;text-transform:uppercase;margin-bottom:2px}'+
-  '.rbio-mascote .bal:before{content:"";position:absolute;left:-7px;bottom:16px;width:12px;height:12px;background:#fff;border-left:1px solid #d9e7ea;border-bottom:1px solid #d9e7ea;transform:rotate(45deg)}'+
+  '.rbio-mascote img{height:180px;width:auto;max-width:170px;object-fit:contain;transition:opacity .45s,transform .45s;filter:drop-shadow(0 8px 14px rgba(10,58,53,.15))}'+
+  '.rbio-mascote .bal{position:relative;background:#fff;border:1px solid #e8dcc4;border-radius:14px;padding:12px 14px;font-size:14px;color:#1c2f2a;max-width:260px;margin-bottom:70px;box-shadow:0 6px 18px rgba(10,58,53,.07);transition:opacity .45s}'+
+  '.rbio-mascote .bal b{display:block;color:#1b6b57;font-size:12px;letter-spacing:.4px;text-transform:uppercase;margin-bottom:2px}'+
+  '.rbio-mascote .bal:before{content:"";position:absolute;left:-7px;bottom:16px;width:12px;height:12px;background:#fff;border-left:1px solid #e8dcc4;border-bottom:1px solid #e8dcc4;transform:rotate(45deg)}'+
   '.rbio-mascote.out img{opacity:0;transform:translateY(8px)}.rbio-mascote.out .bal{opacity:0}'+
   '@media(max-width:560px){.rbio-mascote img{height:140px}.rbio-mascote .bal{margin-bottom:50px;font-size:13px}}';
   var st=document.createElement('style');st.textContent=css;document.head.appendChild(st);
